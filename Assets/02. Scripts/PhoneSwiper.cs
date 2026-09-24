@@ -141,7 +141,7 @@ public class PhoneSwiper : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndD
 
     public void OnDrag(PointerEventData eventData)
     {
-        if (!dragging || isUsingTab || slidemanager.BlockJJS) return;
+        if (!dragging || isUsingTab || slidemanager.isSlide) return;
 
         if (dragStartPointer.y >= Screen.height * 0.7) return;
 
@@ -155,7 +155,7 @@ public class PhoneSwiper : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndD
 
     public void OnEndDrag(PointerEventData eventData)
     {
-        if (!dragging || slidemanager.BlockJJS)
+        if (!dragging || slidemanager.isSlide)
             return;
 
         if (dragStartPointer.y >= Screen.height * 0.7) return;

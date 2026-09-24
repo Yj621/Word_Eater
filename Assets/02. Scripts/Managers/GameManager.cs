@@ -186,7 +186,7 @@ public class GameManager : MonoBehaviour
             onDecline: () =>
             {
                 smanager.isOK = true;
-                smanager.BlockJJS = false;
+                smanager.isSlide = false;
                 if (phoneSwiper != null) phoneSwiper.isUsingTab = false;
             }
         );
@@ -501,7 +501,7 @@ public class GameManager : MonoBehaviour
              {
                  panel.gameObject.SetActive(false);
                  smanager.isOK = true;
-                 smanager.BlockJJS = false;
+                 smanager.isSlide = false;
              });
         phoneSwiper.isUsingTab = false;
     }
@@ -605,7 +605,7 @@ public class GameManager : MonoBehaviour
                       {
                           Panel.gameObject.SetActive(false);
                           smanager.isOK = true;
-                          smanager.BlockJJS = false;
+                          smanager.isSlide = false;
                           phoneSwiper.isUsingTab = false;
                       });
         }
@@ -796,7 +796,7 @@ public class GameManager : MonoBehaviour
         seq.OnComplete(() =>
         {
             smanager.isOK = true;
-            smanager.BlockJJS = false;
+            smanager.isSlide = false;
         });
 
         phoneSwiper.isUsingTab = false;

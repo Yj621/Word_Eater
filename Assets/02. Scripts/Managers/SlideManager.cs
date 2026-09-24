@@ -16,7 +16,7 @@ public class SlideManager : MonoBehaviour
 
     public bool isOK = true;
     public bool isSlide = false;
-    public bool BlockJJS = false;
+    //public bool BlockJJS = false;
     public bool isOn = false;
     void Awake()
     {
@@ -79,7 +79,7 @@ public class SlideManager : MonoBehaviour
 
                 if (swipeY > swipeThreshold && isOK && !phoneswiper.isUsingTab)
                 {
-                    BlockJJS = true;
+                    //BlockJJS = true;
 
                     // 패널 정상화
                     SettingPanel.anchoredPosition = originPos + Vector2.up * SettingPanel.rect.height;
@@ -116,7 +116,7 @@ public class SlideManager : MonoBehaviour
                 if (isOK && !phoneswiper.isUsingTab)
                 {
 
-                    BlockJJS = true;
+                    //BlockJJS = true;
                     isOn = true;
 
                     SettingPanel.anchoredPosition = originPos + Vector2.up * Screen.height;
