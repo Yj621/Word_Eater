@@ -44,7 +44,7 @@ WordEater(Word +Eater의 합성어)
 | :---: | :---: | :---: | :---: |
 | **역할1** | 전체적인 UI 설계 및 기능 | 전체적인 기획 및 도트 | 파이썬을 이용한 단어 유사도 및 관련 단어 알고리즘 구현 |
 | **역할2** | 힌트 / 배터리 / 도감 / 인벤토리 시스템 구현 | 키보드 시스템 구현 및 미니 게임 구현 | 튜토리얼 및 워드이터 생애 주기 구현 |
-| **GitHub** | [@Yj621](https://github.com/Yj621) | [@hipop1109](https://github.com/hipop1109) | [@saru033](https://github.com/saru033) |
+| **GitHub** | [@Yj621](https://github.com/Yj621) | [@hipop1109-dev](https://github.com/hipop1109-dev) | [@saru033](https://github.com/saru033) |
 
 # 게임 설명
 
